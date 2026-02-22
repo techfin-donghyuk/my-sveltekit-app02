@@ -1,0 +1,36 @@
+{
+  "name": "@community/shared-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./db": "./src/db/index.ts",
+    "./schema": "./src/db/schema.ts",
+    "./types": "./src/types/index.ts",
+    "./redis": "./src/redis/index.ts",
+    "./security": "./src/security/index.ts",
+    "./image": "./src/image/index.ts",
+    "./seed": "./src/seed/index.ts"
+  },
+  "scripts": {
+    "seed:admin": "tsx src/seed/seed-admin.ts",
+    "seed:boards": "tsx src/seed/seed-boards.ts",
+    "db:generate": "drizzle-kit generate --config drizzle.config.ts",
+    "db:migrate": "drizzle-kit migrate --config drizzle.config.ts",
+    "db:push": "drizzle-kit push --config drizzle.config.ts"
+  },
+  "dependencies": {
+    "argon2": "^0.44.0",
+    "drizzle-orm": "^0.45.1",
+    "ioredis": "^5.8.1",
+    "postgres": "^3.4.8",
+    "ulid": "^3.0.1",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.8",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

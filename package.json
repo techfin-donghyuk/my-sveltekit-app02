@@ -1,0 +1,17 @@
+{
+  "name": "my-sveltekit-app02-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.18.1",
+  "scripts": {
+    "build": "pnpm -r build",
+    "check": "pnpm -r check",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "db:generate": "pnpm --filter @community/shared-core db:generate",
+    "db:migrate": "pnpm --filter @community/shared-core db:migrate",
+    "db:push": "pnpm --filter @community/shared-core db:push",
+    "seed:admin": "pnpm --filter @community/shared-core seed:admin",
+    "seed:boards": "pnpm --filter @community/shared-core seed:boards"
+  }
+}

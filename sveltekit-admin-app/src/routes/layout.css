@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+:root {
+  --bg: #f9fafb;
+  --surface: #fff;
+  --text: #0f172a;
+  --line: #dbe2ea;
+}
+
+:root.dark {
+  --bg: #0b1220;
+  --surface: #121a2b;
+  --text: #e6edf7;
+  --line: #23314d;
+}
+
+html,
+body {
+  margin: 0;
+  font-family: 'Pretendard', 'Noto Sans KR', system-ui, sans-serif;
+  color: var(--text);
+  background: linear-gradient(170deg, color-mix(in srgb, #2563eb 8%, transparent), transparent 35%), var(--bg);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}

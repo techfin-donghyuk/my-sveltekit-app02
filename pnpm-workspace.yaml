@@ -1,0 +1,4 @@
+packages:
+  - 'sveltekit-community-app'
+  - 'sveltekit-admin-app'
+  - 'packages/*'
